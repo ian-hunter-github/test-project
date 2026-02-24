@@ -1,9 +1,13 @@
-import { describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { renderApp } from '../test/render'
 
 describe('Login flow', () => {
+  beforeEach(() => {
+    localStorage.clear()
+  })
+
   it('shows error for invalid credentials', async () => {
     const user = userEvent.setup()
     renderApp('/login')
