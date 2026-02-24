@@ -1,0 +1,21 @@
+# Cline rules
+
+## Workflow
+
+- Plan first (short bullets).
+- Then implement minimal diffs.
+- List files to change/create before editing.
+- After edits: provide commands to run: `npm run test:run`.
+
+## Stack constraints
+
+- TypeScript only (no .js).
+- React Router v6, RTK, MUI.
+- Auth logic stays in `src/features/auth/authSlice.ts` (UI stays dumb).
+- Prefer fetch over axios unless asked.
+
+## Tests
+
+- Keep existing tests passing.
+- Add/adjust tests with behavior changes.
+- Prefer role/label queries over brittle text.
