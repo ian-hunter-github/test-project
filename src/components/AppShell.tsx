@@ -18,7 +18,7 @@ export default function AppShell() {
       <AppBar position="static" component="header">
         <Toolbar>
           <Typography variant="h6" sx={{ flexGrow: 1 }}>
-            Demo App
+            Demo App (Cycle Test)
           </Typography>
 
           <Typography aria-label="auth-state" sx={{ mr: 2 }}>
