@@ -165,3 +165,5 @@ storybook-static/
 # Local certificates
 certs/
 **/certs/
+
+aichat_admin/
